@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Ski Conditions snow peak</title>
+  <rect width="64" height="64" fill="#0c1220"/>
+  <circle cx="48" cy="17" r="5" fill="#38bdf8"/>
+  <path fill="#1e293b" d="M5 53 24 20l9 15 7-10 19 28Z"/>
+  <path fill="#f0f4f8" d="m10 53 14-25 5 9 4-2 7-10 19 28Z"/>
+  <path fill="#7dd3fc" d="m10 53 13-13 8 5 7-6 21 14Z"/>
+  <path fill="none" stroke="#0c1220" stroke-linecap="round" stroke-width="3" d="m24 28 5 9 4-2m7-10 6 12"/>
+</svg>
